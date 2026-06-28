@@ -1,1 +1,227 @@
 Hello this is code file for this project
+
+1  ls
+    2  ls -lpwsd
+    3  pwd
+    4  whoami
+    5  ls
+    6  ls -l
+    7  git init
+    8  ls
+    9  ls -l
+   10  python testing.py
+   11  python3 testing.py
+   12  python3 --version
+   13  python3 testing.py
+   14  ls 
+   15  ls -l
+   16  rm testing.py
+   17  git init
+   18  ls
+   19  ls -a
+   20  git status
+   21  python3 testing.py
+   22  git status
+   23  git add testing.py
+   24  git status
+   25  git rm --chached
+   26  git status
+   27  git rm --cached
+   28  git rm --cached testing.py
+   29  git status
+   30  git add .
+   31  git status
+   32  git commit -m "added testing file"
+   33  git commit -m "added testing files"
+   34  git status
+   35  git commit -m "Test"
+   36  git config --global --list
+   37  git config --list
+   40  git config --global --list
+   41  git commit -m "Testing GIt"
+   42  git status
+   43  rm tsting.py
+   44  rm testing.py
+   45  git status
+   46  git restore testing.py
+   47  git status
+   48  history
+   49  git status
+   50  git add
+   51  git add git_commands.txt
+   52  git status
+   53  git commit -m "This is text file tracked"
+   54  git status
+   56  git remote -v
+   57  git push origin master
+   58  git remote v
+   59  git remote -v
+   62  git remote -v
+   63  git push origin master
+   64  python3 first-practice.py
+   65  pyhon3 first-practice.py
+   66  pthon3 first-practice.py
+   67  python3 first-practice.py
+   68  git init
+   69  git status
+   70  git add first-practice.py
+   71  git status
+   72  git commit-m "This is fist practice file for github"
+   73  git --help
+   74  git commit -m "This is first practice GitHub"
+   75  git status
+   76  git remote -v
+   77  git status
+   78  git --version
+   79  git remote-v
+   80  git remote -v
+   81  git remote-v
+   82  git --help
+   83  git remote
+   84  git remote -v
+   85  git init
+   86  git status
+   87  ls
+   88  ls -l
+   89  git remote -V
+   90  git remote -v
+   91  git status
+   92  git remote -v
+   94  git remote -v
+   97  git remote -v
+   98  git push origin master
+   99  git remote -v
+  100  git push origin master
+  101  git version
+  102  git status
+  103  git add testing.py
+  104  git status
+  105  git commit -m "This is the 2nd change in code"
+  106  git status
+  107  git remote -v
+  109  git remote -v
+  110  git push origin master
+  111  git status
+  112  git pull  origin master
+  113  git pull origin master
+  114  git push origin master
+  115  git status
+  116  git add.
+  117  git add .
+  118  git status
+  119  git remote -v
+  122  git remote -v
+  123  git push origin master
+  125  git remote -v
+  126  git push origin master
+  127  python3 test2.py
+  128  git status
+  129  git add test2.py
+  130  git status
+  131  git commit -m "This is 2nd testing"
+  132  git stsus
+  133  git status
+  134  git push remote master
+  135  git push origin master
+  136  git status
+  137  git init
+  139  git push origin master
+  140  git remote 0v
+  141  git remote -v
+  143  git remote -v
+  144  git push origin master
+  146  git push origin master
+  147  git status
+  148  history
+  149  git status
+  150  git add git_commands.txt
+  151  git status
+  152  git commit -m "Updated commands"
+  153  git push origin master
+  154  git status
+  155  git push origin master
+  156  git status
+  157  git push origin master
+  158  code git_commands.txt
+  159  git add git_commands.txt
+  160  git status
+  161  git push origin mster
+  162  git push origin master
+  163  git status
+  164  git add git_commands.txt
+  165  git staus
+  166  git status
+  167  git push origin master
+  168  git commit -m "This is updated commnad"
+  169  git status
+  170  git push origin master
+  171  git status
+  172  git commit -m "updated"
+  173  git status
+  174  git push origin master
+  175  git add git_commands.txt
+  176  git commit -m "Updated it many times"
+  177  git push origin master
+  178  git push origin master --force
+  179  git rm --cached git_commands.txt
+  180  git status
+  181  git add git_commands.txt
+  182  git status
+  183  git commint -m "This is final update"
+  184  git commit -m "this is updated code "
+  185  git status
+  186  git push origin master
+  187  git rm git_commands.txt
+  188  git status
+  189  git add command.txt
+  190  git add commands.txt
+  191  git commit -m " This is first code file"
+  192  git stua
+  193  git sttus
+  194  git status
+  195  git push origin master
+  196  clear
+  197  git init
+  198  git status
+  199  git add .
+  200  git status
+  202  git commit -m "this:
+  203  git commit -m "this"
+  204  git status
+  205  clear
+  206  exit
+  207  git status
+  208  git commit -m "this "
+  209  git push origin master
+  211  git remote -v
+  213  git remote -v
+  214  git push origin master
+  216  git remote -v
+  217  git push origin master
+  219  git remote -v
+  220  git push origin master
+  221  git remote -vv
+  222  git remote -v
+  223  git remote remove origin
+  225  git status
+  226  git push origin master
+  228  git status
+  229  git remote -v
+  230  git push origin master
+  231  git log 
+  232  rm -rf .git
+  233  git init
+  235  git add .
+  236  git commit -m "This is again"
+  237  git push origin master
+  239  git remote -v
+  241  git remote -v
+  242  git commit -m "this is code"
+  243  git staus
+  244  git status
+  245  git remomte -v
+  246  git remote 0v
+  247  git remove -v
+  248  git push origin master
+  249  ls
+  250  history
